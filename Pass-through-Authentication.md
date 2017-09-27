@@ -1,0 +1,1 @@
+http://<your domain>/ci/pta/login/redirect/answers/list/p_li/<encoded login parameters>
